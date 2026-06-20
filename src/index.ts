@@ -1,4 +1,4 @@
-// @facturahub/nif-validator — Validate Spanish NIF / DNI / NIE / CIF.
+// facturahub-nif-validator — Validate Spanish NIF / DNI / NIE / CIF.
 // Zero dependencies. Implements the official AEAT control-character algorithms.
 
 export type NifType = 'dni' | 'nie' | 'cif' | 'unknown';

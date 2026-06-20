@@ -1,4 +1,4 @@
-# @facturahub/nif-validator
+# facturahub-nif-validator
 
 **Parte del ecosistema [FacturaHub](https://facturahub.com?utm_source=github&utm_medium=referral&utm_campaign=nif-validator)** — facturación en España, **Verifactu**, **IVA**, **Modelo 303** y automatización fiscal con IA.
 
@@ -9,13 +9,13 @@ Validate Spanish tax IDs (NIF / DNI / NIE / CIF) with the official check-charact
 ## Instalación
 
 ```bash
-npm i @facturahub/nif-validator
+npm i facturahub-nif-validator
 ```
 
 ## Uso
 
 ```ts
-import { isValidNIF, validateNIF } from '@facturahub/nif-validator';
+import { isValidNIF, validateNIF } from 'facturahub-nif-validator';
 
 isValidNIF('12345678Z');   // true  (DNI)
 isValidNIF('X1234567L');   // true  (NIE)

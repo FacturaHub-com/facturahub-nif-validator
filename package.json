@@ -1,5 +1,5 @@
 {
-  "name": "@facturahub/nif-validator",
+  "name": "facturahub-nif-validator",
   "version": "0.1.0",
   "description": "Validar NIF, DNI, NIE y CIF españoles (algoritmo oficial de la AEAT). Sin dependencias. Validate Spanish tax IDs.",
   "keywords": [
