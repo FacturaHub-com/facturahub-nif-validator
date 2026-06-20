@@ -1,5 +1,7 @@
 # @facturahub/nif-validator
 
+**Parte del ecosistema [FacturaHub](https://facturahub.com?utm_source=github&utm_medium=referral&utm_campaign=nif-validator)** — facturación en España, **Verifactu**, **IVA**, **Modelo 303** y automatización fiscal con IA.
+
 > Valida **NIF, DNI, NIE y CIF** españoles con el algoritmo oficial de la AEAT. TypeScript · 0 dependencias · MIT.
 
 Validate Spanish tax IDs (NIF / DNI / NIE / CIF) with the official check-character algorithm.
@@ -47,3 +49,13 @@ Al emitir una factura en España necesitas el NIF/CIF correcto del cliente: un d
 Hecho por [**FacturaHub**](https://facturahub.com?utm_source=npm&utm_medium=referral&utm_campaign=nif-validator) — facturación con IA para autónomos en España: emite **Verifactu**, lleva tu **IVA y Modelo 303** y factura por WhatsApp. Gratis.
 
 ¿Necesitas validar NIFs sin escribir código? Usa el [validador online gratis](https://facturahub.com?utm_source=npm&utm_medium=referral&utm_campaign=nif-validator).
+
+## Ecosistema FacturaHub
+- 🌐 [FacturaHub](https://facturahub.com?utm_source=github&utm_medium=referral&utm_campaign=nif-validator) — la app (gratis, Verifactu incluido)
+- 🔌 [facturahub-api](https://github.com/FacturaHub-com/facturahub-api) — API REST + OpenAPI 3.1
+- 🤖 [facturahub-mcp](https://github.com/FacturaHub-com/facturahub-mcp) — servidor MCP (Claude, Cursor, ChatGPT)
+- 🧾 [facturahub-verifactu](https://github.com/FacturaHub-com/facturahub-verifactu) — Verifactu por API
+- 🧮 Librerías: nif-validator · iva · iban-es · factura-number · verifactu-qr · verifactu-hash · modelo-303
+- ⚙️ Automatización: facturahub-n8n · n8n-nodes-facturahub · facturahub-woocommerce · facturahub-shopify
+
+Temas: Verifactu · Facturación electrónica · IVA · Modelo 303 · AEAT · NIF/CIF · Autónomos · MCP · IA · España
